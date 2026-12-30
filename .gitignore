@@ -1,0 +1,7 @@
+*.mp4
+*.zip
+
+_Private_Do_Not_Share/
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+~$*
